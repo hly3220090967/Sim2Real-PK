@@ -1,0 +1,7 @@
+__pycache__/
+data*/
+logs*/
+*.csv
+*.pt
+*.png
+models/
